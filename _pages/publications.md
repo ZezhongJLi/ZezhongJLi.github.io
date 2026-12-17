@@ -46,10 +46,21 @@ You can also find my articles on my <a href="https://scholar.google.com/citation
 
 ## Conference Presentations
 
-
+  * Z. J. Li, S. Sun, C. L. Bourmaud, M. Jones, B. Raffy, J. S. Luterbacher, “Leveraging the acetalization mechanistic insight to achieve selective xylose isolation and functionalization”, GRC Biomass to Biobased Chemicals and Materials, Newry, ME, U.S.A., June 2025.
+  * Z. J. Li, “Improving hemicellulose and lignin quality in biomass fractionation to facilitate downstream valorization”, Wallenberg Prize Symposium, Stockholm, Sweden, Nov. 2024.
+  * Z. J. Li, S. Sun, C. L. Bourmaud, J. S. Luterbacher, “Phenylboronic Acid Preserves Lignin Native Structures in Pulping Conditions”, GRC Lignin, Easton, MA, U.S.A., July. 2024.
+  * Z. J. Li, A. O. Komarova, M. J. Jones, R. Marti, J. S. Luterbacher, “Production of Biomass-Based Diformylxylose: An Inexpensive Polar Aprotic Ether Solvent”, GRS Biomass to Biobased Chemicals and Materials, Newry, ME, U.S.A., May. 2023.
+  * Z. J. Li, A. Komarova, J. S. Luterbacher, “Towards the Upscale Production of Diformylxylose as a Solvent and a Platform Chemical”, 2022 AIChE Annual Meeting, Phoenix, AZ, U.S.A., Nov. 2022.
+  * A. Komarova, Z. J. Li, J. S. Luterbacher, “A New Class of Xylose-Based Green Solvents Produced from Renewable Biomass”, 2022 AIChE Annual Meeting, Phoenix, AZ, U.S.A., Nov. 2022.
+  * Z. J. Li, S. Srebnik, O. Rojas, “Structural characterization of single-chain alginate”, 48th World Chemistry Congress, Canada, Aug. 2021. 
+  * Z. J. Li, S. Srebnik, “CO2 Adsorption Potential of Porous Organic Cages for Carbon Capture”, Advanced in Functional Materials, Feb. 2021.
+  * Z. J. Li, L. B. Cheng, A. Ebneyamini, J. Y. Kim, J. R. Grace, J. Lim, N. Ellis, “Sorbent-enhanced biochar-direct chemical looping process for hydrogen production with CO2 capture”, 13th International Conference on Fluidized Bed Technology, Vancouver, Canada, May 2021. 
+  * A. Ebneyamini, L. B. Cheng, J. Y. Kim, Z. J. Li, J. R. Grace, J. Lim, N. Ellis, “Equilibrium analysis of pressurized sorbent regeneration by combining methane reforming, combustion and calcination”, 13th International Conference on Fluidized Bed Technology, Vancouver, Canada, May 2021. 
+  * Z. J. Li, A. Ebneyamini, J. Y. Kim, J. R. Grace, N. Ellis, J. C. Lim, “The effect of calcination extent on sorbent utilization in calcium looping”, 2019 AIChE Annual Meeting, Orlando, U.S.A., Nov. 2019.
+  * Z. J. Li, J. Young Kim, N. Ellis, J. R. Grace, J. C. Lim, “Air oxidation kinetics of commercial-grade iron powder as an oxygen carrier for chemical looping methane reforming”, 2017 AIChE Annual Meeting, Minneapolis, U.S.A., Nov. 2017.
 
 <style>
 .page__content ul ul > li + li {
-  margin-top: 0.35em;
+  margin-top: 0.5em;
 }
 </style>
