@@ -30,7 +30,7 @@ epfl_photo_credit: "Credit: Adrien Buttier - EPFL CC BY-SA 4.0"
   <div>
     <p class="media-outlet">EPFL News</p>
     <h3 id="epfl-story-title"><a href="https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood/">A new way to get more valuable materials from wood</a></h3>
-    <p>How a simple chemical modification using borax can preserve lignin during conventional pulping and unlock its potential for renewable chemicals and materials.</p>
+    <p>How a simple chemical modification using borax preserves lignin during conventional pulping and unlocks its potential for renewable chemicals and materials.</p>
   </div>
   <figure>
     <img src="/images/A7501051 2.jpg">
