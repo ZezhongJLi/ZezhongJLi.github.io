@@ -19,24 +19,27 @@ Work experience
 ======
 * <strong>2026–present: Senior Research Scientist </strong><br>
   BioProducts Institute, UBC 
-  <span style="display: block; margin-top: 0.3em;">
+  <span style="display: block; margin-top: 0.3em;text-align: justify;">
   Developing integrated approaches to biomass fractionation and advanced biobased materials. Research includes cellulose       processing and functional lignin materials.</span>
 
 
 * <strong>2021–2025: Doctoral Assistant</strong><br>
 Laboratory of Sustainable and Catalytic Processing, EPFL<br>
-Advisor: Prof. Jeremy Luterbacher<br>
+Advisor: Prof. Jeremy Luterbacher
+<span style="display: block; margin-top: 0.3em;text-align: justify;">
 Investigated biomass protection chemistry, catalytic sugar conversion and lignin-first fractionation, combining mechanistic studies, process scale-up and sustainability assessment.
 
 * <strong>2019–2021: Research Assistant</strong><br>
-BioProducts Institute, UBC<br>
+BioProducts Institute, UBC
+<span style="display: block; margin-top: 0.3em;text-align: justify;">
 Advisors: Profs. Orlando Rojas and Simcha Srebnik<br>
-Molecular simulations of alginate–water–cation interactions and porous organic liquids for carbon capture.
+Molecular simulations of alginate–water–cation interactions and porous organic liquids for carbon capture.</span>
 
 * <strong>2017-2021: Research Assistant</strong><br>
 Clean Energy Research Centre / Fluidization Research Centre, UBC <br>
-Supervisors: Profs. John R. Grace, C. Jim Lim, and Naoko Ellis<br>
-Carbon capture, calcium looping, biomass gasification and hydrogen production, combining experiments, reaction kinetics, computational modelling and pilot-system design.
+Supervisors: Profs. John R. Grace, C. Jim Lim, and Naoko Ellis
+<span style="display: block; margin-top: 0.3em;text-align: justify;">
+Carbon capture, calcium looping, biomass gasification and hydrogen production, combining experiments, reaction kinetics, computational modelling and pilot-system design.</span>
 
   
 Awards
