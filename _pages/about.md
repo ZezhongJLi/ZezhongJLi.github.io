@@ -20,5 +20,8 @@ I hold a Bachelor of Applied Science in Chemical and Biological Engineering from
 When I am not exploring the chemical and engineering world, you’ll often find me hiking or skiing in the mountains, painting watercolours, or enjoying an evening at the opera.
 </p>
 <figure>
+  <a href="https://www.grc.org/biomass-to-biobased-chemicals-and-materials-grs-conference/2027/">
+    <img src="/images/GRC signup.png">
+  </a>
     <img src="/images/GRC signup.png">
 </figure>
