@@ -73,7 +73,7 @@ experimental chemistry, modelling and sustainability assessment, I aim to develo
 .research-row {
   display: grid;
 #  grid-template-columns: minmax(0, 1fr) min(32%, 220px);
-  grid-template-columns: minmax(0, 9fr) minmax(0, 11fr);
+  grid-template-columns: minmax(0, 9fr) min(25%, 220px);
   gap: 2.5rem;
   align-items: start;
   margin: 2rem 0;
@@ -90,7 +90,7 @@ experimental chemistry, modelling and sustainability assessment, I aim to develo
 .research-row figure {
   display: block;
   width: 100%;
-#  max-width: 220px;
+  max-width: 300px;
   margin: 0;
 }
 
