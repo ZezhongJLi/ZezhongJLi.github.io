@@ -72,8 +72,7 @@ experimental chemistry, modelling and sustainability assessment, I aim to develo
 <style>
 .research-row {
   display: grid;
-#  grid-template-columns: minmax(0, 1fr) min(32%, 220px);
-  grid-template-columns: minmax(0, 9fr) min(25%, 220px);
+  grid-template-columns: minmax(0, calc(0.8 * (100% - 2.5rem - min(25%, 220px)))) min(30%, 264px);
   gap: 2.5rem;
   align-items: start;
   margin: 2rem 0;
