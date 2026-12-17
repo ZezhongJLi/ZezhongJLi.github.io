@@ -20,7 +20,7 @@ Work experience
 * <strong>2026–present: Senior Research Scientist </strong><br>
   BioProducts Institute, UBC 
   <span style="display: block; margin-top: 0.3em;">
-  Developing integrated approaches to biomass fractionation and advanced biobased materials. Research includes cellulose       processing and functional lignin materials.
+  Developing integrated approaches to biomass fractionation and advanced biobased materials. Research includes cellulose       processing and functional lignin materials.</span>
 
 
 * <strong>2021–2025: Doctoral Assistant</strong><br>
