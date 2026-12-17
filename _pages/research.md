@@ -13,24 +13,27 @@ experimental chemistry, modelling and sustainability assessment, I aim to develo
 <p style="text-align: justify;">
 We develop flexible extraction strategies that preserve the chemical functionality of lignin and carbohydrates based on the intended use of the products.
 </p>
+
 ## Renewable platform chemicals
 <p style="text-align: justify;">
 We explore selective functionalization and scalable catalytic conversion to produce chemical building blocks from biomass, such as sugar alcohols and non-edible carbohydrates.
 </p>
-## 
-<p style="text-align: justify;">
 
-</p>
-## 
+## Cellulose materials
 <p style="text-align: justify;">
-
-</p>
-## 
-<p style="text-align: justify;">
-
+We construct process-property correlations to understand how emerging extraction strategies influence cellulose properties and how to exploit them.
 </p>
 
-## 
+## Functional lignin materials
 <p style="text-align: justify;">
-
+We give biobased materials additional properties to monetize the preserved lignin functionalities and structures in "lignin-first" fractionation. 
 </p>
+
+## Process design and sustainability
+<p style="text-align: justify;">
+We integrate recyclability, biodegradability, techno-economic analysis and life-cycle assessment to guide product and process development.
+</p>
+
+<br><br>
+* Illustrations were partially enhanced with LLM, including ChatGPT.
+
