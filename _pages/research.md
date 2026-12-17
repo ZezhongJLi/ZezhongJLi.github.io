@@ -80,6 +80,7 @@ layout: single
 .research-page p {
   margin: 0;
   line-height: 1.7;
+  text-align: justify;
 }
 
 .research-page .research-lead {
