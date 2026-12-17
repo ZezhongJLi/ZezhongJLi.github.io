@@ -11,14 +11,14 @@ You can also find my articles on my <a href="https://scholar.google.com/citation
 ## Journal Articles
 
 * <strong>2026</strong><br>
-  * <strong>Z. J. Li</strong>, R. Bi, M. Rolland, N. Bapat, S. Sun, C. Bourmaud, S. Zheng, M. Darra, J. Wu, C. Carvajal, G. van Erven, L. Amoroso, G. Nyström, T. Abitbol, O. Rojas, J. Luterbacher, “<a href="https://www.nature.com/articles/s41586-026-11372-z">Reversible lignin stabilization during aqueous alkaline pulping</a>,” Nature (2026), 660, 739–744.
-  * <strong>Z. J. Li</strong>, D. Patel, S. Sun, C. Bourmaud, T. Chen, D. Vlachos, J. S. Luterbacher, “<a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202501562">Mechanistic Insight into Xylose Functionalization through Acetalization</a>,” ChemSusChem (2026), 19, 1, e202501562.
-  * Y. J. Kim, H. Y. Park, <strong>Z. J. Li</strong>, J. Y. Kim, "<a href="https://www.sciencedirect.com/science/article/pii/S1226086X2600345X">Data-driven catalyst–process optimization of the water–gas shift reaction using an interpretable TabPFN–ensemble framework</a>," ournal of Industrial and Engineering Chemistry (2026), 163, 529-543. 
+  * <strong>Z. J. Li</strong>, R. Bi, M. Rolland, N. A. Bapat, S. Sun, C. L. Bourmaud, S. Zheng, M. Darra, J. Wu, C. Carvajal, G. van Erven, L. Amoroso, T. Abitbol, G. Nyström, O. J. Rojas, J. S. Luterbacher, “<a href="https://www.nature.com/articles/s41586-026-11372-z">Reversible lignin stabilization during aqueous alkaline pulping</a>,” Nature (2026), 660, 739–744.
+  * <strong>Z. J. Li</strong>, D. Patel, S. Sun, C. Bourmaud, T. Chen, D. Vlachos, J. S. Luterbacher, “<a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cssc.202501562">Aldehyde Electrophilicity and Ring Strain Govern Xylose Acetalization Pathways for Biobased Chemical Production</a>,” ChemSusChem (2026), 19, 1, e202501562.
+  * Y. J. Kim, H. Y. Park, <strong>Z. J. Li</strong>, J. Y. Kim, "<a href="https://www.sciencedirect.com/science/article/pii/S1226086X2600345X">Data-driven catalyst–process optimization of the water–gas shift reaction using an interpretable TabPFN–ensemble framework</a>," Journal of Industrial and Engineering Chemistry (2026), 163, 529-543. 
 
 * <strong>2025</strong><br>
-  * S. Sun,<sup>1</sup> <strong>Z. J. Li,<sup>1</sup></strong> M. Rolland, T. Nelis, S. Jin, S. Zheng, Y. Lin, W. H. Bic, J. S. Luterbacher, “<a href="https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202511282">Size-selective Functionalization of Sugars and Polyols using Zeolites for Renewable Surfactant Production</a>,” Angewandte Chemie (2025), 64, e202511282.
+  * S. Sun,<sup>1</sup> <strong>Z. J. Li,<sup>1</sup></strong> Y.-C. Lin, M. Rolland, T. Nelis, S. Jin, S. Zheng, B. N. Raffy, W. H. Bi, E. Amstad, J. S. Luterbacher, “<a href="https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202511282">Size-selective Functionalization of Sugars and Polyols using Zeolites for Renewable Surfactant Production</a>,” Angewandte Chemie International Edition (2025), 64(39), e202511282.
   * A. Ebneyamini, <strong>Z. J. Li</strong>, Y. J. Lee, C. J. Lim, N. Ellis, J. R. Grace, J. Y. Kim, “<a href="https://www.sciencedirect.com/science/article/pii/S001623612501230X">Thermodynamic and Kinetic Analysis of Autothermal Syngas-Generating Limestone Calcination Process for Ammonia Synthesis</a>,” Fuel (2025), 398, 135505.
-  * <strong>Z. J. Li</strong>, J. I. Jeon, A. Ebneyamini, C. J. Lim, N. Ellis, J. R. Grace, J. Y. Kim, “<a href="https://www.sciencedirect.com/science/article/pii/S0255270125000406">Kinetic-Embedded CFD Modelling of Integrated Steam Methane Reforming and Limestone Calcination in a Fluidized Bed Reactor</a>,” Chemical Engineering and Processing-Process Intensification (2025), 110190.
+  * <strong>Z. J. Li</strong>, J. I. Jeon, A. Ebneyamini, C. J. Lim, N. Ellis, J. R. Grace, J. Y. Kim, “<a href="https://www.sciencedirect.com/science/article/pii/S0255270125000406">Kinetic-Embedded CFD Modelling of Integrated Steam Methane Reforming and Limestone Calcination in a Fluidized Bed Reactor</a>,” Chemical Engineering and Processing-Process Intensification (2025), 209, 110190.
 
 
 * <strong>2024</strong><br>
@@ -32,8 +32,8 @@ You can also find my articles on my <a href="https://scholar.google.com/citation
 
 
 * <strong>2022</strong><br>
-  * <strong>Z. J. Li</strong>, S. Srebnik, O. J. Rojas, “Competitive Effects of Hydration and Cation Complexation on Single Chain Alginate,” Biomacromolecules (2022), 23, 5, 1949-1957.
-  * J. Y. Kim, <strong>Z. J. Li,<sup>*</sup></strong> N. Ellis, C. J. Lim, J. R. Grace, “Dynamic Monte Carlo Reactor Modelling of Calcium Looping with Sorbent Purge and Utilization Decay,” Chemical Engineering Journal (2022), 435, 134954.
+  * <strong>Z. J. Li</strong>, S. Srebnik, O. J. Rojas, “<a href="https://pubs.acs.org/bomaf6/article-abstract/23/5/1949/375739/Competing-Effects-of-Hydration-and-Cation?redirectedFrom=fulltext">Competing Effects of Hydration and Cation Complexation in Single-Chain Alginate</a>,” Biomacromolecules (2022), 23, 5, 1949-1957.
+  * J. Y. Kim, <strong>Z. J. Li,<sup>*</sup></strong> N. Ellis, C. J. Lim, J. R. Grace, “<a href="https://www.sciencedirect.com/science/article/abs/pii/S1385894722004600">Dynamic Monte Carlo Reactor Modelling of Calcium Looping with Sorbent Purge and Utilization Decay</a>,” Chemical Engineering Journal (2022), 435, 134954.
 
 
 * <strong>2021</strong><br>
@@ -53,8 +53,8 @@ You can also find my articles on my <a href="https://scholar.google.com/citation
   * Z. J. Li, A. Komarova, J. S. Luterbacher, “Towards the Upscale Production of Diformylxylose as a Solvent and a Platform Chemical”, 2022 AIChE Annual Meeting, Phoenix, AZ, U.S.A., Nov. 2022.
   * A. Komarova, Z. J. Li, J. S. Luterbacher, “A New Class of Xylose-Based Green Solvents Produced from Renewable Biomass”, 2022 AIChE Annual Meeting, Phoenix, AZ, U.S.A., Nov. 2022.
   * Z. J. Li, S. Srebnik, O. Rojas, “Structural characterization of single-chain alginate”, 48th World Chemistry Congress, Canada, Aug. 2021. 
-  * Z. J. Li, S. Srebnik, “CO2 Adsorption Potential of Porous Organic Cages for Carbon Capture”, Advanced in Functional Materials, Feb. 2021.
-  * Z. J. Li, L. B. Cheng, A. Ebneyamini, J. Y. Kim, J. R. Grace, J. Lim, N. Ellis, “Sorbent-enhanced biochar-direct chemical looping process for hydrogen production with CO2 capture”, 13th International Conference on Fluidized Bed Technology, Vancouver, Canada, May 2021. 
+  * Z. J. Li, S. Srebnik, “CO<sub>2</sub> Adsorption Potential of Porous Organic Cages for Carbon Capture”, Advances in Functional Materials, Feb. 2021.
+  * Z. J. Li, L. B. Cheng, A. Ebneyamini, J. Y. Kim, J. R. Grace, J. Lim, N. Ellis, “Sorbent-enhanced biochar-direct chemical looping process for hydrogen production with CO<sub>2</sub> capture”, 13th International Conference on Fluidized Bed Technology, Vancouver, Canada, May 2021. 
   * A. Ebneyamini, L. B. Cheng, J. Y. Kim, Z. J. Li, J. R. Grace, J. Lim, N. Ellis, “Equilibrium analysis of pressurized sorbent regeneration by combining methane reforming, combustion and calcination”, 13th International Conference on Fluidized Bed Technology, Vancouver, Canada, May 2021. 
   * Z. J. Li, A. Ebneyamini, J. Y. Kim, J. R. Grace, N. Ellis, J. C. Lim, “The effect of calcination extent on sorbent utilization in calcium looping”, 2019 AIChE Annual Meeting, Orlando, U.S.A., Nov. 2019.
   * Z. J. Li, J. Young Kim, N. Ellis, J. R. Grace, J. C. Lim, “Air oxidation kinetics of commercial-grade iron powder as an oxygen carrier for chemical looping methane reforming”, 2017 AIChE Annual Meeting, Minneapolis, U.S.A., Nov. 2017.
