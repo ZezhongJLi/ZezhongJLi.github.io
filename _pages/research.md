@@ -91,7 +91,7 @@ layout: single
 
 .research-page .research-row {
   display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(1.4rem, 4vw, 2.5rem);
   align-items: center;
   padding-block: clamp(1.5rem, 4vw, 2.5rem);
@@ -114,7 +114,7 @@ layout: single
   display: block;
   justify-self: center;
   width: 100%;
-  max-width: 23.5rem;
+  max-width: 300px;
   margin: 0;
 }
 
