@@ -59,4 +59,15 @@ Awards
 
 Service and leadership
 ======
-* Currently signed in to 43 different slack teams
+* <strong>2026–present: Acting Research Manager </strong><br>
+  Bioproducts Institute, UBC <br>
+
+* <strong>2026–present: Lab Safety Manager </strong><br>
+  Bioproducts Institute, UBC <br>
+
+* <strong>2027: Chair </strong><br>
+  Gordon Research Seminar on Biomass to Biobased Chemicals and Materials <br>
+  Gordon Research Conferences, Newry, ME, U.S.A.
+
+
+ 
