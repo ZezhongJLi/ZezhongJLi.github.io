@@ -8,13 +8,15 @@ redirect_from:
 ---
 
 {% include base_path %}
+<br>
+
 
 Education
 ======
 * <strong>Ph.D. in Chemistry and Chemical Engineering</strong><br>École polytechnique fédérale de Lausanne (EPFL), Switzerland, 2025
 
 * <strong>Bachelor of Applied Science in Chemical Engineering</strong><br>University of British Columbia (UBC), Canada, 2020
-
+<br>
 Work experience
 ======
 * <strong>2026–present: Senior Research Scientist </strong><br>
@@ -30,9 +32,9 @@ Advisor: Prof. Jeremy Luterbacher
 Investigated biomass protection chemistry, catalytic sugar conversion and lignin-first fractionation, combining mechanistic studies, process scale-up and sustainability assessment.
 
 * <strong>2019–2021: Research Assistant</strong><br>
-BioProducts Institute, UBC
+BioProducts Institute, UBC<br>
+Advisors: Profs. Orlando Rojas and Simcha Srebnik
 <span style="display: block; margin-top: 0.3em;text-align: justify;">
-Advisors: Profs. Orlando Rojas and Simcha Srebnik<br>
 Molecular simulations of alginate–water–cation interactions and porous organic liquids for carbon capture.</span>
 
 * <strong>2017-2021: Research Assistant</strong><br>
@@ -40,7 +42,7 @@ Clean Energy Research Centre / Fluidization Research Centre, UBC <br>
 Supervisors: Profs. John R. Grace, C. Jim Lim, and Naoko Ellis
 <span style="display: block; margin-top: 0.3em;text-align: justify;">
 Carbon capture, calcium looping, biomass gasification and hydrogen production, combining experiments, reaction kinetics, computational modelling and pilot-system design.</span>
-
+<br>
   
 Awards
 ======
