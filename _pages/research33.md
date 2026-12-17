@@ -1,6 +1,6 @@
 ---
 title: "Biopolymers: From extraction to applications"
-permalink: /research/
+permalink: /research-draft-33/
 author_profile: true
 layout: single
 ---
