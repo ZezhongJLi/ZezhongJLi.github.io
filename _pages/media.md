@@ -33,14 +33,8 @@ epfl_photo_credit: "Adrien Buttier - EPFL"
     <p>How temporary borate protection preserves lignin’s chemical reactivity during alkaline pulping, opening up uses in adhesives and other materials.</p>
   </div>
   <figure>
-    {% if page.epfl_photo and page.epfl_photo != "" %}
-      <img src="{{ page.epfl_photo | relative_url }}" alt="{{ page.epfl_photo_alt | escape }}" loading="lazy">
-      {% if page.epfl_photo_credit and page.epfl_photo_credit != "" %}
-        <figcaption>{{ page.epfl_photo_credit | escape }}</figcaption>
-      {% endif %}
-    {% else %}
-      <div class="media-photo-slot">Photo forthcoming</div>
-    {% endif %}
+    <img src="/images/A7501051 2.jpg">
+    <figcaption>{{ page.epfl_photo_credit | escape }}</figcaption>
   </figure>
 </section>
 
