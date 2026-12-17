@@ -21,17 +21,18 @@ You can also find my articles on my <a href="https://scholar.google.com/citation
   * <strong>Z. J. Li</strong>, J. I. Jeon, A. Ebneyamini, C. J. Lim, N. Ellis, J. R. Grace, J. Y. Kim, “<a href="https://www.sciencedirect.com/science/article/pii/S0255270125000406">Kinetic-Embedded CFD Modelling of Integrated Steam Methane Reforming and Limestone Calcination in a Fluidized Bed Reactor</a>,” Chemical Engineering and Processing-Process Intensification (2025), 110190.
 
 
-
-* <strong>2026</strong><br>
-
-
-* <strong>2026</strong><br>
+* <strong>2024</strong><br>
+  * A. O. Komarova,1 <strong>Z. J. Li,<sup>1</sup></strong> M. J. Jones, O. Erni, F. Neuenschwander, J. D. Medrano-García, G. Guillén-Gosálbez, F. Maréchal, R. Marti, J. S. Luterbacher, “<a href="https://pubs.acs.org/ascecg/article/12/34/12879/143404/Sustainable-One-Pot-Production-and-Scale-Up-of-the">Sustainable One-Pot Production and Scale-Up of the New Platform Chemical Diformylxylose (DFX) from Agricultural Biomass</a>,” ACS Sustainable Chemistry & Engineering (2024), 12, 34, 12879-12889. 
+  * J. Y. Kim,1 <strong>Z. J. Li,<sup>1</sup></strong> H. S. Jung, J. Y. Nam, W. C. Sung, J. W. Bae, D. H. Lee, “<a href="https://www.sciencedirect.com/science/article/pii/S1385894724028134">Renewable Methyl Acetate Production from Dimethyl Ether Carbonylation in a Fluidized Bed Reactor</a>,” Chemical Engineering Journal (2024), 489, 151326.
 
 
-* <strong>2026</strong><br>
+* <strong>2023</strong><br>
 
 
-* <strong>2026</strong><br>
+* <strong>2022</strong><br>
+
+
+* <strong>2021</strong><br>
 
 
 <a href=" -- "> *** </a>
