@@ -1,5 +1,5 @@
 ---
-title: "Biopolymers: From extraction to applications"
+title: "Biopolymers: From extraction to applicationss"
 permalink: /research/
 author_profile: true
 ---
