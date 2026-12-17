@@ -17,6 +17,7 @@ Education
 
 * <strong>Bachelor of Applied Science in Chemical Engineering</strong><br>University of British Columbia (UBC), Canada, 2020
 <br>
+
 Work experience
 ======
 * <strong>2026–present: Senior Research Scientist </strong><br>
