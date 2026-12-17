@@ -18,7 +18,7 @@ epfl_photo_credit: "Credit: Adrien Buttier - EPFL CC BY-SA 4.0"
   <div>
     <p class="media-outlet">UBC Forestry</p>
     <h3 id="ubc-story-title"><a href="https://forestry.ubc.ca/news/new-process-could-help-pulp-mills-unlock-more-value-from-wood/">New process could help pulp mills unlock more value from wood</a></h3>
-    <p>How borate-assisted pulping could help mills recover lignin and hemicellulose for renewable products while producing strong fibres for papermaking.</p>
+    <p>How our research could help the forest industry diversify beyond traditional pulp and paper production and create more value from every tree.</p>
   </div>
   <figure>
     <img src="/images/P1010308.jpeg">
@@ -30,7 +30,7 @@ epfl_photo_credit: "Credit: Adrien Buttier - EPFL CC BY-SA 4.0"
   <div>
     <p class="media-outlet">EPFL News</p>
     <h3 id="epfl-story-title"><a href="https://actu.epfl.ch/news/a-new-way-to-get-more-valuable-materials-from-wood/">A new way to get more valuable materials from wood</a></h3>
-    <p>How temporary borate protection preserves lignin’s chemical reactivity during alkaline pulping, opening up uses in adhesives and other materials.</p>
+    <p>How a simple chemical modification using borax can preserve lignin during conventional pulping and unlock its potential for renewable chemicals and materials.</p>
   </div>
   <figure>
     <img src="/images/A7501051 2.jpg">
@@ -39,6 +39,7 @@ epfl_photo_credit: "Credit: Adrien Buttier - EPFL CC BY-SA 4.0"
 </section>
 
 ## Video
+<p>Why every carbon in biomass is sacred and how my research uses protection chemistry to preserve the value of all three major components of wood.</p>
 <div class="media-video">
   <iframe
     src="https://www.youtube-nocookie.com/embed/agkNZyOj_cc?start=2"
