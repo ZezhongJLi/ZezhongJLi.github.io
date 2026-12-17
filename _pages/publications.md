@@ -33,13 +33,16 @@ You can also find my articles on my <a href="https://scholar.google.com/citation
 
 * <strong>2022</strong><br>
   * <strong>Z. J. Li</strong>, S. Srebnik, O. J. Rojas, “Competitive Effects of Hydration and Cation Complexation on Single Chain Alginate,” Biomacromolecules (2022), 23, 5, 1949-1957.
-  * J. Y. Kim, <strong>Z. J. Li,<sup>*</sup></strong>, N. Ellis, C. J. Lim, J. R. Grace, “Dynamic Monte Carlo Reactor Modelling of Calcium Looping with Sorbent Purge and Utilization Decay,” Chemical Engineering Journal (2022), 435, 134954.
+  * J. Y. Kim, <strong>Z. J. Li,<sup>*</sup></strong> N. Ellis, C. J. Lim, J. R. Grace, “Dynamic Monte Carlo Reactor Modelling of Calcium Looping with Sorbent Purge and Utilization Decay,” Chemical Engineering Journal (2022), 435, 134954.
 
 
 * <strong>2021</strong><br>
+  * <strong>Z. J. Li</strong>, S. Srebnik, O. J. Rojas, “<a href="https://pubs.acs.org/bomaf6/article-abstract/22/9/4027/413645/Revisiting-Cation-Complexation-and-Hydrogen?redirectedFrom=fulltext">Revisiting Cation Complexation and Hydrogen Bonding of Single-Chain Polyguluronate Alginate</a>,” Biomacromolecules (2021), 22, 9, 4027–4036. 
+  * A. Ebneyamini, <strong>Z. J. Li,<sup>*</sup></strong> J. Y. Kim, J. R. Grace, C. J. Lim, N. Ellis, “<a href="https://www.sciencedirect.com/science/article/pii/S221298202100113X">Effect of Calcination Temperature and Extent on the Multi-Cycle CO<sub>2</sub> Carrying Capacity of Lime-Based Sorbents</a>,” Journal of CO<sub>2</sub> Utilization (2021), 49, 101546.
+  * <strong>Z. J. Li</strong>, S. Srebnik, “<a href="https://pubs.rsc.org/cp/article-abstract/23/17/10311/681614/Expanding-carbon-capture-capacity-uncovering?redirectedFrom=fulltext">Expanding Carbon Capture Capacity: Uncovering Additional CO<sub>2</sub> Adsorption Sites in Imine-Linked Porous Organic Cages</a>,” Physical Chemistry Chemical Physics (2021), 23, 10311-10320.
+  * J. Y. Kim, <strong>Z. J. Li</strong>, N. Ellis, C. J. Lim, J. R. Grace, “<a href="https://www.sciencedirect.com/science/article/pii/S0378382020309930">Model for Attrition in Sorption-enhanced Chemical-looping Reforming in Fluidized Beds</a>,” Fuel Processing Technology (2021), 213, 106702.
+  * A. Ebneyamini, J. Y. Kim, <strong>Z. J. Li</strong>, J. R. Grace, J. C. Lim, N. Ellis, “<a href="https://www.sciencedirect.com/science/article/pii/S1226086X20301301">Sorbent Steam Reactivation and Methane-Concentrated Calcination for Calcium-Looping Carbon Capture: Compatibilities and Limitations</a>,” Journal of Industrial and Engineering Chemistry (2020), 87, 40–45.
 
-
-<a href=" -- "> *** </a>
 
 ## Conference Presentations
 
