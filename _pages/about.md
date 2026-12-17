@@ -7,7 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-<br>
 <p style="text-align: justify;">
 I am a Senior Research Scientist in <a href="https://rojas.chbe.ubc.ca/">Biobased Colloids and Materials</a> at the University of British Columbia’s <a href="https://bpi.ubc.ca/">BioProducts Institute</a>. My research combines sustainable chemistry and chemical engineering to transform plant biomass into renewable chemicals and materials. 
 </p>
