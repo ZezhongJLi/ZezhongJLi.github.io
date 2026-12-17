@@ -19,49 +19,44 @@ Work experience
 ======
 * <strong>2026–present: Senior Research Scientist </strong><br>
   Bioproducts Institute, UBC <br>
-  
 Developing integrated approaches to biomass fractionation and advanced biobased materials. Research includes cellulose processing and functional lignin materials.
 
 
 * <strong>2021–2025: Doctoral Assistant</strong><br>
 Laboratory of Sustainable and Catalytic Processing, EPFL<br>
 Advisor: Prof. Jeremy Luterbacher<br>
-
 Investigated biomass protection chemistry, catalytic sugar conversion and lignin-first fractionation, combining mechanistic studies, process scale-up and sustainability assessment.
 
+* <strong>2019–2021: Research Assistant</strong><br>
+Bioproducts Institute, UBC<br>
+Advisors: Profs. Orlando Rojas and Simcha Srebnik<br>
+Molecular simulations of alginate–water–cation interactions and porous organic liquids for carbon capture.
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* <strong>2017-2021: Research Assistant</strong><br>
+Clean Energy Research Centre / Fluidization Research Centre, UBC <br>
+Supervisors: Profs. John R. Grace, C. Jim Lim, and Naoko Ellis<br>
+Carbon capture, calcium looping, biomass gasification and hydrogen production, combining experiments, reaction kinetics, computational modelling and pilot-system design.
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
   
-Talks
+Awards
 ======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
+* 2025 · Best Presentation, Gordon Research Seminar on Biomass
+* 2020 · Governor General’s Silver Medal
+* 2020 · Lefèvre Medal and Prize in Chemical Engineering
+* 2020 · Thomas Bennett Student Enrichment Memorial Award
+* 2019 · Trek Excellence Award for Continuing Students
+* 2019 · Quan Memorial Scholarship
+* 2019 · Faculty of Applied Science International Student Scholarship
+* 2019 · Work Learn International Undergraduate Research Award
+* 2018 · Trek Excellence Award for Continuing Students
+* 2018 · Faculty of Applied Science International Student Scholarship
+* 2018 · Work Learn International Undergraduate Research Award
+* 2017 · Donald F. Othmer Sophomore Academic Excellence Award
+* 2017 · Work Learn International Undergraduate Research Award
+* 2016 · Trek Excellence Award for Continuing Students
+* 2016 · Faculty of Applied Science International Student Scholarship
+
+
 Service and leadership
 ======
 * Currently signed in to 43 different slack teams
