@@ -18,8 +18,8 @@ Education
 Work experience
 ======
 * <strong>2026–present: Senior Research Scientist </strong><br>
-  Bioproducts Institute, UBC <br>
-Developing integrated approaches to biomass fractionation and advanced biobased materials. Research includes cellulose processing and functional lignin materials.
+  BioProducts Institute, UBC <br><br>
+  Developing integrated approaches to biomass fractionation and advanced biobased materials. Research includes cellulose       processing and functional lignin materials.
 
 
 * <strong>2021–2025: Doctoral Assistant</strong><br>
@@ -28,7 +28,7 @@ Advisor: Prof. Jeremy Luterbacher<br>
 Investigated biomass protection chemistry, catalytic sugar conversion and lignin-first fractionation, combining mechanistic studies, process scale-up and sustainability assessment.
 
 * <strong>2019–2021: Research Assistant</strong><br>
-Bioproducts Institute, UBC<br>
+BioProducts Institute, UBC<br>
 Advisors: Profs. Orlando Rojas and Simcha Srebnik<br>
 Molecular simulations of alginate–water–cation interactions and porous organic liquids for carbon capture.
 
@@ -60,14 +60,17 @@ Awards
 Service and leadership
 ======
 * <strong>2026–present: Acting Research Manager </strong><br>
-  Bioproducts Institute, UBC <br>
+  BioProducts Institute, UBC <br>
 
 * <strong>2026–present: Lab Safety Manager </strong><br>
-  Bioproducts Institute, UBC <br>
+  BioProducts Institute, UBC <br>
 
 * <strong>2027: Chair </strong><br>
   Gordon Research Seminar on Biomass to Biobased Chemicals and Materials <br>
   Gordon Research Conferences, Newry, ME, U.S.A.
+
+* <strong>Peer-reviewer</strong><br>
+  
 
 
  
