@@ -19,3 +19,6 @@ I hold a Bachelor of Applied Science in Chemical and Biological Engineering from
 <p style="text-align: justify;">
 When I am not exploring the chemical and engineering world, you’ll often find me hiking or skiing in the mountains, painting watercolours, or enjoying an evening at the opera.
 </p>
+<figure>
+    <img src="/images/GRC signup.png">
+</figure>
