@@ -19,12 +19,14 @@ Work experience
 ======
 * <strong>2026–present: Senior Research Scientist </strong><br>
   Bioproducts Institute, UBC <br>
+  
 Developing integrated approaches to biomass fractionation and advanced biobased materials. Research includes cellulose processing and functional lignin materials.
 
 
 * <strong>2021–2025: Doctoral Assistant</strong><br>
 Laboratory of Sustainable and Catalytic Processing, EPFL<br>
 Advisor: Prof. Jeremy Luterbacher<br>
+
 Investigated biomass protection chemistry, catalytic sugar conversion and lignin-first fractionation, combining mechanistic studies, process scale-up and sustainability assessment.
 
 
