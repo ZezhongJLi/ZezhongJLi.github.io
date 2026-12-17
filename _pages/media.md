@@ -39,7 +39,7 @@ epfl_photo_credit: "Credit: Adrien Buttier - EPFL CC BY-SA 4.0"
 </section>
 
 ## Video
-<p>Why every carbon in biomass is sacred and how my research uses protection chemistry to preserve the value of all three major components of wood.</p>
+<p><strong>Every carbon in biomass is sacred.</strong> This is how my research uses protection chemistry to preserve the value of all three major components of wood.</p>
 <div class="media-video">
   <iframe
     src="https://www.youtube-nocookie.com/embed/agkNZyOj_cc?start=2"
