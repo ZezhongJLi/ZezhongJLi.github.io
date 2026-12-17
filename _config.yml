@@ -26,10 +26,10 @@ author:
   avatar           : "Sharp Portrait in a Softly Blurred Laboratory crop.png"
   name             : "Your Sidebar Name"
   pronouns         : # example: "she/her"  
-  bio              : "Senior Research Scientist \n University of British Columbia"
+  bio              : "Senior Research Scientist"
   location         : "Vancouver, Canada"
   employer         : "University of British Columbia"
-  uri              : # URL
+  uri              : https://rojas.chbe.ubc.ca/group-members/
   email            : "zezhong.li@ubc.ca" 
 
   # Academic websites
