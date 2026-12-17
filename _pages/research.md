@@ -20,25 +20,49 @@ experimental chemistry, modelling and sustainability assessment, I aim to develo
   </figure>
 </section>
 
-## Renewable platform chemicals
-<p style="text-align: justify;">
-We explore selective functionalization and scalable catalytic conversion to produce chemical building blocks from biomass, such as sugar alcohols and non-edible carbohydrates.
-</p>
+<section class="research-row">
+  <div>
+    <h2>Renewable platform chemicals</h2>
+    <p>We explore selective functionalization and scalable catalytic conversion to produce chemical building blocks from biomass, such as sugar alcohols and non-edible carbohydrates.</p>
+  </div>
 
-## Cellulose materials
-<p style="text-align: justify;">
-We construct process-property correlations to understand how emerging extraction strategies influence cellulose properties and how to exploit them.
-</p>
+  <figure>
+    <img src="/images/2 zeolite fig.png">
+  </figure>
+</section>
 
-## Functional lignin materials
-<p style="text-align: justify;">
-We give biobased materials additional properties to monetize the preserved lignin functionalities and structures in "lignin-first" fractionation. 
-</p>
+<section class="research-row">
+  <div>
+    <h2>Cellulosic materials</h2>
+    <p>We construct process-property correlations to understand how emerging extraction strategies influence cellulose properties and how to exploit them.</p>
+  </div>
 
-## Process design and sustainability
-<p style="text-align: justify;">
-We integrate recyclability, biodegradability, techno-economic analysis and life-cycle assessment to guide product and process development.
-</p>
+  <figure>
+    <img src="/images/3 pulp.png">
+  </figure>
+</section>
+
+<section class="research-row">
+  <div>
+    <h2>Functional lignin materials</h2>
+    <p>We give biobased materials additional properties to monetize the preserved lignin functionalities and structures in "lignin-first" fractionation.</p>
+  </div>
+
+  <figure>
+    <img src="/images/4 lignin.png">
+  </figure>
+</section>
+
+<section class="research-row">
+  <div>
+    <h2>Process design and sustainability</h2>
+    <p>We integrate recyclability, biodegradability, techno-economic analysis and life-cycle assessment to guide product and process development.</p>
+  </div>
+
+  <figure>
+    <img src="/images/5 LCA.png">
+  </figure>
+</section>
 
 <br><br>
 * Illustrations were partially enhanced with LLM, including ChatGPT.
@@ -46,8 +70,8 @@ We integrate recyclability, biodegradability, techno-economic analysis and life-
 <style>
 .research-row {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-  gap: 1.5rem;
+  grid-template-columns: minmax(0, 1fr) min(32%, 220px);
+  gap: 1.25rem;
   align-items: start;
   margin: 2rem 0;
 }
@@ -56,8 +80,14 @@ We integrate recyclability, biodegradability, techno-economic analysis and life-
   margin-top: 0;
 }
 
+.research-row p {
+  text-align: justify;
+}
+
 .research-row figure {
   display: block;
+  width: 100%;
+  max-width: 220px;
   margin: 0;
 }
 
@@ -67,11 +97,10 @@ We integrate recyclability, biodegradability, techno-economic analysis and life-
   height: auto;
 }
 
-@media (max-width: 700px) {
+@media (max-width: 550px) {
   .research-row {
     grid-template-columns: 1fr;
     gap: 0.75rem;
   }
 }
 </style>
-
