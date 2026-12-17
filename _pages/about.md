@@ -23,5 +23,4 @@ When I am not exploring the chemical and engineering world, you’ll often find 
   <a href="https://www.grc.org/biomass-to-biobased-chemicals-and-materials-grs-conference/2027/">
     <img src="/images/GRC signup.png">
   </a>
-    <img src="/images/GRC signup.png">
 </figure>
