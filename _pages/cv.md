@@ -17,7 +17,7 @@ Education
 
 Work experience
 ======
-* 2026–present: Senior Research Scientist
+* 2026–present: Senior Research Scientist <br>
   Bioproducts Institute, UBC
 Developing integrated approaches to biomass fractionation and advanced biobased materials. Research includes cellulose processing and functional lignin materials.
 
