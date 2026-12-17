@@ -17,10 +17,10 @@ Education
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* 2026–present: Senior Research Scientist
+  Bioproducts Institute, UBC
+Developing integrated approaches to biomass fractionation and advanced biobased materials. Research includes cellulose processing and functional lignin materials.
+
 
 * Fall 2015: Research Assistant
   * GitHub University
