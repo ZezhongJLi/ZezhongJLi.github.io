@@ -38,7 +38,7 @@ Advisors: Profs. Orlando Rojas and Simcha Srebnik
 <span style="display: block; margin-top: 0.3em;text-align: justify;">
 Molecular simulations of alginate–water–cation interactions and porous organic liquids for carbon capture.</span>
 
-* <strong>2017-2021: Research Assistant</strong><br>
+* <strong>2017–2021: Research Assistant</strong><br>
 Clean Energy Research Centre / Fluidization Research Centre, UBC <br>
 Supervisors: Profs. John R. Grace, C. Jim Lim, and Naoko Ellis
 <span style="display: block; margin-top: 0.3em;text-align: justify;">
