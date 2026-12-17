@@ -22,14 +22,18 @@ You can also find my articles on my <a href="https://scholar.google.com/citation
 
 
 * <strong>2024</strong><br>
-  * A. O. Komarova,1 <strong>Z. J. Li,<sup>1</sup></strong> M. J. Jones, O. Erni, F. Neuenschwander, J. D. Medrano-García, G. Guillén-Gosálbez, F. Maréchal, R. Marti, J. S. Luterbacher, “<a href="https://pubs.acs.org/ascecg/article/12/34/12879/143404/Sustainable-One-Pot-Production-and-Scale-Up-of-the">Sustainable One-Pot Production and Scale-Up of the New Platform Chemical Diformylxylose (DFX) from Agricultural Biomass</a>,” ACS Sustainable Chemistry & Engineering (2024), 12, 34, 12879-12889. 
-  * J. Y. Kim,1 <strong>Z. J. Li,<sup>1</sup></strong> H. S. Jung, J. Y. Nam, W. C. Sung, J. W. Bae, D. H. Lee, “<a href="https://www.sciencedirect.com/science/article/pii/S1385894724028134">Renewable Methyl Acetate Production from Dimethyl Ether Carbonylation in a Fluidized Bed Reactor</a>,” Chemical Engineering Journal (2024), 489, 151326.
+  * A. O. Komarova,<sup>1</sup> <strong>Z. J. Li,<sup>1</sup></strong> M. J. Jones, O. Erni, F. Neuenschwander, J. D. Medrano-García, G. Guillén-Gosálbez, F. Maréchal, R. Marti, J. S. Luterbacher, “<a href="https://pubs.acs.org/ascecg/article/12/34/12879/143404/Sustainable-One-Pot-Production-and-Scale-Up-of-the">Sustainable One-Pot Production and Scale-Up of the New Platform Chemical Diformylxylose (DFX) from Agricultural Biomass</a>,” ACS Sustainable Chemistry & Engineering (2024), 12, 34, 12879-12889. 
+  * J. Y. Kim,<sup>1</sup> <strong>Z. J. Li,<sup>1</sup></strong> H. S. Jung, J. Y. Nam, W. C. Sung, J. W. Bae, D. H. Lee, “<a href="https://www.sciencedirect.com/science/article/pii/S1385894724028134">Renewable Methyl Acetate Production from Dimethyl Ether Carbonylation in a Fluidized Bed Reactor</a>,” Chemical Engineering Journal (2024), 489, 151326.
 
 
 * <strong>2023</strong><br>
+  * J. Y. Kim, D. Kim, <strong>Z. J. Li</strong>, C. Dariva, Y. Cao, N. Ellis, “<a href="https://www.sciencedirect.com/science/article/pii/S0360544222027864">Predicting and Optimizing Syngas Production from Fluidized Bed Biomass Gasifiers: A Machine Learning Approach</a>,” Energy (2023), 263, 125900.
+  * L. B. Cheng, J. Y. Kim, A. Ebneyamini, <strong>Z. J. Li</strong>, C. J. Lim, N. Ellis, “<a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/cjce.24482">Thermodynamic Modelling of Hydrogen Production in Sorbent-enhanced Biochar-direct Chemical Looping Process</a>,” The Canadian Journal of Chemical Engineering (2023), 101, 121-136.
 
 
 * <strong>2022</strong><br>
+  * <strong>Z. J. Li</strong>, S. Srebnik, O. J. Rojas, “Competitive Effects of Hydration and Cation Complexation on Single Chain Alginate,” Biomacromolecules (2022), 23, 5, 1949-1957.
+  * J. Y. Kim, <strong>Z. J. Li,<sup>*</sup></strong>, N. Ellis, C. J. Lim, J. R. Grace, “Dynamic Monte Carlo Reactor Modelling of Calcium Looping with Sorbent Purge and Utilization Decay,” Chemical Engineering Journal (2022), 435, 134954.
 
 
 * <strong>2021</strong><br>
