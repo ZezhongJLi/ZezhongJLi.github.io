@@ -20,6 +20,8 @@ experimental chemistry, modelling and sustainability assessment, I aim to develo
   </figure>
 </section>
 
+<br>
+
 <section class="research-row">
   <div>
     <h2>Renewable platform chemicals</h2>
@@ -30,7 +32,7 @@ experimental chemistry, modelling and sustainability assessment, I aim to develo
     <img src="/images/2 zeolite fig.png">
   </figure>
 </section>
-
+<br>
 <section class="research-row">
   <div>
     <h2>Cellulosic materials</h2>
@@ -41,7 +43,7 @@ experimental chemistry, modelling and sustainability assessment, I aim to develo
     <img src="/images/3 pulp.png">
   </figure>
 </section>
-
+<br>
 <section class="research-row">
   <div>
     <h2>Functional lignin materials</h2>
@@ -52,7 +54,7 @@ experimental chemistry, modelling and sustainability assessment, I aim to develo
     <img src="/images/4 lignin.png">
   </figure>
 </section>
-
+<br>
 <section class="research-row">
   <div>
     <h2>Process design and sustainability</h2>
@@ -64,14 +66,14 @@ experimental chemistry, modelling and sustainability assessment, I aim to develo
   </figure>
 </section>
 
-<br><br>
+<br>
 * Illustrations were partially enhanced with LLM, including ChatGPT.
 
 <style>
 .research-row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) min(32%, 220px);
-  gap: 1.25rem;
+  gap: 2.5rem;
   align-items: start;
   margin: 2rem 0;
 }
