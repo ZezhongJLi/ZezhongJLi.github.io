@@ -21,14 +21,8 @@ epfl_photo_credit: "Adrien Buttier - EPFL"
     <p>How borate-assisted pulping could help mills recover lignin and hemicellulose for renewable products while producing strong fibres for papermaking.</p>
   </div>
   <figure>
-    {% if page.ubc_photo and page.ubc_photo != "" %}
-      <img src="{{ page.ubc_photo | relative_url }}" alt="{{ page.ubc_photo_alt | escape }}" loading="lazy">
-      {% if page.ubc_photo_credit and page.ubc_photo_credit != "" %}
-        <figcaption>{{ page.ubc_photo_credit | escape }}</figcaption>
-      {% endif %}
-    {% else %}
-      <div class="media-photo-slot">Photo forthcoming</div>
-    {% endif %}
+    <img src="/images/P1010308.jpeg">
+    <figcaption>{{ page.ubc_photo_credit | escape }}</figcaption>
   </figure>
 </section>
 
