@@ -19,10 +19,6 @@ experimental chemistry, modelling and sustainability assessment, I aim to develo
     <img src="/images/1 frac fig.png">
   </figure>
 </section>
-## Selective biomass fractionation
-<p style="text-align: justify;">
-We develop flexible extraction strategies that preserve the chemical functionality of lignin and carbohydrates based on the intended use of the products.
-</p>
 
 ## Renewable platform chemicals
 <p style="text-align: justify;">
@@ -46,4 +42,36 @@ We integrate recyclability, biodegradability, techno-economic analysis and life-
 
 <br><br>
 * Illustrations were partially enhanced with LLM, including ChatGPT.
+
+<style>
+.research-row {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin: 2rem 0;
+}
+
+.research-row h2 {
+  margin-top: 0;
+}
+
+.research-row figure {
+  display: block;
+  margin: 0;
+}
+
+.research-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 700px) {
+  .research-row {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
+</style>
 
