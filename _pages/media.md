@@ -6,10 +6,10 @@ layout: single
 # Upload photos to images/media/, then fill in the path and alt text below.
 ubc_photo: "P1010308.jpeg"
 ubc_photo_alt: ""
-ubc_photo_credit: "Charlotte Fisher - UBC FES"
+ubc_photo_credit: "Credit: Charlotte Fisher - UBC FES CC BY-SA 4.0"
 epfl_photo: "A7501051 2.jpg"
 epfl_photo_alt: ""
-epfl_photo_credit: "Adrien Buttier - EPFL"
+epfl_photo_credit: "Credit: Adrien Buttier - EPFL CC BY-SA 4.0"
 ---
 
 ## Research coverage
