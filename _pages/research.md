@@ -2,7 +2,6 @@
 title: "Biopolymers: From extraction to applications"
 permalink: /research/
 author_profile: true
-layout: single
 ---
 
 <div class="research-page">
