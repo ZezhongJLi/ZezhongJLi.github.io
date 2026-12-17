@@ -38,7 +38,31 @@ epfl_photo_credit: "Credit: Adrien Buttier - EPFL CC BY-SA 4.0"
   </figure>
 </section>
 
+## Video
+<div class="media-video">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/agkNZyOj_cc?start=2"
+    title="YouTube video"
+    loading="lazy"
+    allow="encrypted-media; picture-in-picture; fullscreen"
+    allowfullscreen></iframe>
+</div>
+
+[Watch on YouTube](https://www.youtube.com/watch?v=agkNZyOj_cc&t=2s)
+
 <style>
+.media-video {
+  max-width: 44rem;
+  margin: 0.75rem 0;
+}
+
+.media-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
 .media-story {
   display: grid;
   grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
