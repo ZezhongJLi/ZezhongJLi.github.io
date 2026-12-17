@@ -12,7 +12,7 @@ redirect_from:
 Education
 ======
 * <strong>Ph.D. in Chemistry and Chemical Engineering</strong><br>École polytechnique fédérale de Lausanne (EPFL), Switzerland, 2025
-<br>
+
 * <strong>Bachelor of Applied Science in Chemical Engineering</strong><br>University of British Columbia (UBC), Canada, 2020
 
 Work experience
