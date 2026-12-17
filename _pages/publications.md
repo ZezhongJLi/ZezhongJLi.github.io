@@ -16,7 +16,10 @@ You can also find my articles on my <a href="https://scholar.google.com/citation
   * Y. J. Kim, H. Y. Park, <strong>Z. J. Li</strong>, J. Y. Kim, "<a href="https://www.sciencedirect.com/science/article/pii/S1226086X2600345X">Data-driven catalyst–process optimization of the water–gas shift reaction using an interpretable TabPFN–ensemble framework</a>," ournal of Industrial and Engineering Chemistry (2026), 163, 529-543. 
 
 * <strong>2025</strong><br>
-  * S. Sun,1  <strong>Z. J. Li,<sup>1</sup></strong> M. Rolland, T. Nelis, S. Jin, S. Zheng, Y. Lin, W. H. Bic, J. S. Luterbacher, “Size-selective Functionalization of Sugars and Polyols using Zeolites for Renewable Surfactant Production,” Angewandte Chemie (2025), 64, e202511282.
+  * S. Sun,<sup>1</sup> <strong>Z. J. Li,<sup>1</sup></strong> M. Rolland, T. Nelis, S. Jin, S. Zheng, Y. Lin, W. H. Bic, J. S. Luterbacher, “<a href="https://onlinelibrary.wiley.com/doi/full/10.1002/anie.202511282">Size-selective Functionalization of Sugars and Polyols using Zeolites for Renewable Surfactant Production</a>,” Angewandte Chemie (2025), 64, e202511282.
+  * A. Ebneyamini, <strong>Z. J. Li</strong>, Y. J. Lee, C. J. Lim, N. Ellis, J. R. Grace, J. Y. Kim, “<a href="https://www.sciencedirect.com/science/article/pii/S001623612501230X">Thermodynamic and Kinetic Analysis of Autothermal Syngas-Generating Limestone Calcination Process for Ammonia Synthesis</a>,” Fuel (2025), 398, 135505.
+  * <strong>Z. J. Li</strong>, J. I. Jeon, A. Ebneyamini, C. J. Lim, N. Ellis, J. R. Grace, J. Y. Kim, “https://www.sciencedirect.com/science/article/pii/S0255270125000406">Kinetic-Embedded CFD Modelling of Integrated Steam Methane Reforming and Limestone Calcination in a Fluidized Bed Reactor</a>,” Chemical Engineering and Processing-Process Intensification (2025), 110190.
+
 
 
 * <strong>2026</strong><br>
@@ -31,7 +34,7 @@ You can also find my articles on my <a href="https://scholar.google.com/citation
 * <strong>2026</strong><br>
 
 
-
+<a href=" -- "> *** </a>
 
 ## Conference Presentations
 
