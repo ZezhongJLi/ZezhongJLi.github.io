@@ -9,6 +9,16 @@ modification shape the properties of biopolymers, using application requirements
 experimental chemistry, modelling and sustainability assessment, I aim to develop efficient pathways from plant biomass to useful products.
 </p>
 
+<section class="research-row">
+  <div>
+    <h2>Functional lignin materials</h2>
+    <p>We develop flexible extraction strategies that preserve the chemical functionality of lignin and carbohydrates based on the intended use of the products.</p>
+  </div>
+
+  <figure>
+    <img src="/images/1 frac fig.png">
+  </figure>
+</section>
 ## Selective biomass fractionation
 <p style="text-align: justify;">
 We develop flexible extraction strategies that preserve the chemical functionality of lignin and carbohydrates based on the intended use of the products.
