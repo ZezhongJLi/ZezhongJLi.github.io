@@ -23,14 +23,14 @@ repository               : "ZezhongJLi/ZezhongJLi.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "Sharp Portrait in a Softly Blurred Laboratory crop.png"
   name             : "Your Sidebar Name"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "Senior Research Scientist \n University of British Columbia"
+  location         : "Vancouver, Canada"
+  employer         : "University of British Columbia"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "zezhong.li@ubc.ca" 
 
   # Academic websites
   academia         : # URL
