@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <p style="text-align: justify;">
-I am a Senior Research Scientist in <a href="https://rojas.chbe.ubc.ca/">Biobased Colloids and Materials</a> at the University of British Columbia’s <a href="https://bpi.ubc.ca/">BioProducts Institute</a>. My research combines sustainable chemistry and chemical engineering to transform plant biomass into renewable chemicals and materials. 
+My name is Zezhong Li, and I am a Senior Research Scientist in <a href="https://rojas.chbe.ubc.ca/">Biobased Colloids and Materials</a> at the University of British Columbia’s <a href="https://bpi.ubc.ca/">BioProducts Institute</a>. My research combines sustainable chemistry and chemical engineering to transform plant biomass into renewable chemicals and materials. 
 </p>
 <p style="text-align: justify;">
 I earned my Ph.D. in Chemistry and Chemical Engineering at EPFL in 2025 under Professor <a href="https://www.epfl.ch/labs/lpdc/">Jeremy Luterbacher</a>, investigating selective sugar functionalization and reversible lignin stabilization during pulping. My current work focuses on streamlining the production of advanced biobased materials from upstream biomass fractionation and bidirectional process design of the extraction and valorization of biopolymers.
